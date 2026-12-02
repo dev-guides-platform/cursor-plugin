@@ -1,0 +1,26 @@
+{
+  "$schema": "https://cursor.com/schemas/plugin.schema.json",
+  "name": "devguides",
+  "displayName": "DevGuides",
+  "version": "1.0.0",
+  "description": "Search published technical field guides, author and revise private Markdown drafts in DevGuides Studio, upload diagrams and animations, query Studio analytics and discussions, and publish reviewed revisions.",
+  "author": {
+    "name": "WellSpun LLC",
+    "email": "support@devguides.com",
+    "url": "https://www.devguides.com"
+  },
+  "homepage": "https://www.devguides.com/docs/connect#cursor",
+  "repository": "https://github.com/dev-guides-platform/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "devguides",
+    "developer-guides",
+    "documentation",
+    "technical-writing",
+    "markdown",
+    "mcp",
+    "analytics"
+  ],
+  "mcpServers": "./mcp.json"
+}

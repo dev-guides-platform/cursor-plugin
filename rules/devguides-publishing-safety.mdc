@@ -1,0 +1,10 @@
+---
+description: Enforces DevGuides Studio-first drafting and explicit human revision approval before publishing any guide.
+alwaysApply: true
+---
+
+# DevGuides Publishing Safety Rules
+
+- Never call `publish_draft` or `publish_guide_revision` unless the user has explicitly asked you to publish that specific reviewed revision.
+- When creating or updating a DevGuides draft (`create_draft`, `update_draft`) or published-guide working copy (`save_guide_revision`), keep it private in DevGuides Studio and share the returned `editUrl` and `revision` UUID with the user first.
+- When citing published DevGuides articles retrieved via `search_guides` or `read_guide`, always include the guide title and canonical `https://www.devguides.com/...` URL.

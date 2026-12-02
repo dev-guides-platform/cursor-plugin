@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "devguides": {
+      "url": "https://www.devguides.com/api/mcp",
+      "auth": {
+        "CLIENT_ID": "devguides-cursor",
+        "scopes": [
+          "guides:read",
+          "drafts:read",
+          "drafts:write",
+          "media:upload",
+          "guides:publish",
+          "revisions:read",
+          "revisions:write",
+          "analytics:author"
+        ]
+      }
+    }
+  }
+}
