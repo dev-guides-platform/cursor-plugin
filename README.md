@@ -54,14 +54,14 @@ Merge the following block into `~/.cursor/mcp.json` (user-wide) or `.cursor/mcp.
 
 ---
 
-## OAuth Scopes & MCP Tools (17 Author Tools)
+## OAuth Scopes & MCP Tools (18 Author Tools)
 
 | Scope | Tools | Capabilities |
 | --- | --- | --- |
 | `guides:read` | `search_guides`, `read_guide`, `public_stats` | Search published guides by keyword/topic, read exact stored GitHub Flavored Markdown, and view catalog counts. |
 | `drafts:read` | `list_drafts`, `read_draft` | List and read your private unpublished Studio drafts and edit links. |
 | `drafts:write` | `create_draft`, `update_draft` | Create and update private Studio drafts with UUID `idempotencyKey` and `expectedRevision` protection. |
-| `media:upload` | `begin_media_upload`, `finish_media_upload` | Upload PNG/JPEG/WebP covers & diagrams (≤ 3 MiB) and MP4/WebM animations (≤ 10 MiB). |
+| `media:upload` | `begin_media_upload`, `finish_media_upload`, `import_media_from_url` | Upload PNG/JPEG/WebP covers & diagrams (≤ 3 MiB) and MP4/WebM animations (≤ 10 MiB), or import directly from a public HTTPS URL. |
 | `guides:publish` | `publish_draft` | Publish an explicitly approved draft revision to a live canonical URL. |
 | `revisions:read` | `list_guide_revisions`, `read_guide_revision` | Inspect pending private working copies of already-published guides. |
 | `revisions:write` | `save_guide_revision` | Save edits to a published guide’s private working copy without changing the live page. |

@@ -1,0 +1,18 @@
+{
+  "name": "devguides",
+  "owner": {
+    "name": "WellSpun LLC",
+    "email": "support@devguides.com"
+  },
+  "metadata": {
+    "description": "Official DevGuides plugin for Cursor",
+    "version": "1.0.1"
+  },
+  "plugins": [
+    {
+      "name": "devguides",
+      "source": ".",
+      "description": "Search published technical field guides, author and revise private Markdown drafts in DevGuides Studio, upload diagrams and animations, query Studio analytics and discussions, and publish reviewed revisions."
+    }
+  ]
+}
