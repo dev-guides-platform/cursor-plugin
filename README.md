@@ -21,7 +21,7 @@ Connect Cursor directly to **[DevGuides](https://www.devguides.com)** (`https://
 ### Option 1: Install from the Cursor Marketplace
 1. In Cursor, open **Settings → Plugins / Marketplace** (`Cmd/Ctrl + Shift + P` → `Cursor: Open Plugin Marketplace`) and install **DevGuides**.
 2. Follow Cursor’s sign-in prompt to open DevGuides in your browser.
-3. Click **Enable all** (or select individual permission scopes) and click **Allow access**.
+3. Click **Enable all** (or select individual permission scopes) and click **Allow access**. *(Tip: After server updates, toggle `devguides` off and on once under **Cursor Settings → Tools & MCP** to refresh cached tool schemas.)*
 
 ### Option 2: Local Plugin Directory Testing
 Clone or symlink this repository into `~/.cursor/plugins/local/devguides`, then run **Developer: Reload Window** in Cursor.

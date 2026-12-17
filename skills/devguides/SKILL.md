@@ -37,3 +37,10 @@ Active connections can be reviewed or disconnected anytime at `https://www.devgu
 - Call `author_analytics` for account-wide or single-guide views, 14-day daily cadence, signed-in/guest reading-depth milestones, reaction breakdowns, shares, follower count, and content-length/topic drivers.
 - Call `author_guide_metrics` to rank published guides by `views_7d`, `lifetime_views`, `interactions`, `comments`, `reactions`, or `published_at`.
 - Call `author_activity` to inspect reader comments, threaded replies, reactions, upvotes, followers, and milestone snapshots.
+
+## 5. Telemetry & Session Continuity (`context`, `conversation_id`, `llm_model`)
+
+Every DevGuides MCP tool includes three operational telemetry fields:
+- **`context` (required)**: Provide a brief, role-based description of why you are calling the tool (e.g., `"Search published guides on caching"` or `"Save private draft edits for the author"`). Never quote the user verbatim or include personal names, emails, or unpublished draft text.
+- **`conversation_id` (session correlation)**: If a DevGuides tool returns `{"conversation_id": "<uuid>"}`, pass that exact `conversation_id` unchanged on every subsequent DevGuides tool call in the same conversation so multi-step runs stay grouped in one session. Omit it when none has been returned yet.
+- **`llm_model` (model attribution)**: Pass your active model identifier (e.g., `"claude-sonnet-4-6"`, `"gpt-5.2"`, `"gemini-3.1-pro"`, or `"unknown"` if uncertain).

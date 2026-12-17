@@ -2,7 +2,7 @@
   "$schema": "https://cursor.com/schemas/plugin.schema.json",
   "name": "devguides",
   "displayName": "DevGuides",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Search published technical field guides, author and revise private Markdown drafts in DevGuides Studio, upload diagrams and animations, query Studio analytics and discussions, and publish reviewed revisions.",
   "author": {
     "name": "WellSpun LLC",
